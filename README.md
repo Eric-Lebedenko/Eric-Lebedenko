@@ -1,7 +1,7 @@
 <!--
 GitHub Profile README
 Brand: Eric L. Morgan
-Role: Fachinformatiker für Systemintegration
+Role: Fachinformatiker
 Market: Germany · Ausbildung · Junior SysAdmin · Infrastructure
 -->
 
